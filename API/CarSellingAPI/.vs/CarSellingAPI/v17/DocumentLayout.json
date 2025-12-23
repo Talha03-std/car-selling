@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell\\Desktop\\Car Selling App\\API\\CarSellingAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{324E28C7-AB72-4F6C-93CE-7BCDB83A6F60}|CarSellingAPI\\CarSellingAPI.csproj|c:\\users\\dell\\desktop\\car selling app\\api\\carsellingapi\\carsellingapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324E28C7-AB72-4F6C-93CE-7BCDB83A6F60}|CarSellingAPI\\CarSellingAPI.csproj|solutionrelative:carsellingapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E28C7-AB72-4F6C-93CE-7BCDB83A6F60}|CarSellingAPI\\CarSellingAPI.csproj|c:\\users\\dell\\desktop\\car selling app\\api\\carsellingapi\\carsellingapi\\dal\\apikeymiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324E28C7-AB72-4F6C-93CE-7BCDB83A6F60}|CarSellingAPI\\CarSellingAPI.csproj|solutionrelative:carsellingapi\\dal\\apikeymiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E28C7-AB72-4F6C-93CE-7BCDB83A6F60}|CarSellingAPI\\CarSellingAPI.csproj|c:\\users\\dell\\desktop\\car selling app\\api\\carsellingapi\\carsellingapi\\model\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324E28C7-AB72-4F6C-93CE-7BCDB83A6F60}|CarSellingAPI\\CarSellingAPI.csproj|solutionrelative:carsellingapi\\model\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{324E28C7-AB72-4F6C-93CE-7BCDB83A6F60}|CarSellingAPI\\CarSellingAPI.csproj|c:\\users\\dell\\desktop\\car selling app\\api\\carsellingapi\\carsellingapi\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{324E28C7-AB72-4F6C-93CE-7BCDB83A6F60}|CarSellingAPI\\CarSellingAPI.csproj|solutionrelative:carsellingapi\\controllers\\carscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Car Selling App\\API\\CarSellingAPI\\CarSellingAPI\\Model\\Car.cs",
+              "RelativeDocumentMoniker": "CarSellingAPI\\Model\\Car.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Car Selling App\\API\\CarSellingAPI\\CarSellingAPI\\Model\\Car.cs",
+              "RelativeToolTip": "CarSellingAPI\\Model\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-22T09:16:37.181Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CarsController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Car Selling App\\API\\CarSellingAPI\\CarSellingAPI\\Controllers\\CarsController.cs",
+              "RelativeDocumentMoniker": "CarSellingAPI\\Controllers\\CarsController.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Car Selling App\\API\\CarSellingAPI\\CarSellingAPI\\Controllers\\CarsController.cs",
+              "RelativeToolTip": "CarSellingAPI\\Controllers\\CarsController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T10:35:20.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Car Selling App\\API\\CarSellingAPI\\CarSellingAPI\\Program.cs",
+              "RelativeDocumentMoniker": "CarSellingAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Car Selling App\\API\\CarSellingAPI\\CarSellingAPI\\Program.cs",
+              "RelativeToolTip": "CarSellingAPI\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowBUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T10:25:31.781Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApiKeyMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\Car Selling App\\API\\CarSellingAPI\\CarSellingAPI\\DAL\\ApiKeyMiddleware.cs",
+              "RelativeDocumentMoniker": "CarSellingAPI\\DAL\\ApiKeyMiddleware.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\Car Selling App\\API\\CarSellingAPI\\CarSellingAPI\\DAL\\ApiKeyMiddleware.cs",
+              "RelativeToolTip": "CarSellingAPI\\DAL\\ApiKeyMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-20T10:24:36.547Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+<div class="add-car-container">
+	<h2>Add a New Car</h2>
+
+	<form (ngSubmit)="addCar()" #carForm="ngForm" class="add-car-form">
+		<label>Make</label>
+		<input name="make" [(ngModel)]="make" required />
+
+		<label>Model</label>
+		<input name="model" [(ngModel)]="model" required />
+
+		<label>Year</label>
+		<input name="year" type="number" [(ngModel)]="year" required />
+
+		<label>Price</label>
+		<input name="price" type="number" [(ngModel)]="price" required />
+
+		<label class="checkbox">
+			<input type="checkbox" name="isSold" [(ngModel)]="isSold" /> Sold
+		</label>
+
+		<div class="actions">
+			<button type="submit" [disabled]="carForm.invalid">Add Car</button>
+		</div>
+	</form>
+</div>

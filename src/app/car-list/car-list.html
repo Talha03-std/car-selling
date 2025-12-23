@@ -1,0 +1,41 @@
+<div class="car-list">
+  <h2>Available Cars</h2>
+
+  <div *ngIf="loading">Loading cars...</div>
+
+  <div *ngIf="!loading && cars.length === 0">
+    No cars found.
+  </div>
+
+  <div class="cards" *ngIf="cars.length > 0">
+    <div class="card" *ngFor="let car of cars">
+      <div class="card-header">{{ car.make }} {{ car.model }}</div>
+      <div class="card-body">
+        <div><strong>Year:</strong> {{ car.year }}</div>
+        <div><strong>Price:</strong> {{ car.price }}</div>
+      </div>
+    </div>
+  </div>
+
+  <div *ngIf="cars.length > 0" class="table-wrap">
+    <h3>List View</h3>
+    <table class="cars-table">
+      <thead>
+        <tr>
+          <th>Make</th>
+          <th>Model</th>
+          <th>Year</th>
+          <th>Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let car of cars">
+          <td>{{ car.make }}</td>
+          <td>{{ car.model }}</td>
+          <td>{{ car.year }}</td>
+          <td>{{ car.price }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>

@@ -1,0 +1,6 @@
+.hero{background:#f5f7fb;padding:48px 0}
+.hero-inner{max-width:980px;margin:0 auto;text-align:center}
+.hero h1{font-size:36px;margin:0 0 8px}
+.actions{margin-top:18px}
+.btn{display:inline-block;padding:8px 14px;background:#1976d2;color:#fff;border-radius:4px;text-decoration:none;margin:0 6px}
+.btn.outline{background:transparent;color:#1976d2;border:1px solid #1976d2}
